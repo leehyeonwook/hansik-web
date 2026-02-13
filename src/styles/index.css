@@ -1,0 +1,13 @@
+@import './variables.css';
+@import './reset.css';
+
+/* Global utilities can go here */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.serif-text {
+    font-family: var(--font-serif);
+}

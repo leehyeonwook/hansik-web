@@ -1,0 +1,30 @@
+:root {
+  /* Modern Obangsaek (Five Colors) Palette */
+  --color-primary-red: #B71C1C;   /* Fire / South */
+  --color-primary-blue: #0D47A1;  /* Wood / East */
+  --color-primary-yellow: #FBC02D; /* Earth / Center */
+  --color-primary-white: #FAFAFA; /* Metal / West */
+  --color-primary-black: #212121; /* Water / North */
+
+  /* Neutral Tones */
+  --color-bg-paper: #F5F5F0;      /* Traditional Paper Texture feel */
+  --color-text-main: #212121;
+  --color-text-muted: #757575;
+  --color-border: #E0E0E0;
+
+  /* Typography */
+  --font-sans: 'Noto Sans KR', sans-serif;
+  --font-serif: 'Noto Serif KR', serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 64px;
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 80px;
+}
